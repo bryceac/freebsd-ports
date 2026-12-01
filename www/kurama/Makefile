@@ -10,12 +10,10 @@ WWW=	https://kurama.cc
 LICENSE=	MIT
 LICENSE_FILE=	${WRKSRC}/LICENSE
 
-USES=	cargo llvm:lib
+USES=	cargo
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	bryceac
-
-MAKE_ENV=	LIBCLANG_PATH=${LLVM_PREFIX}/lib
 
 PLIST_FILES=	bin/${PORTNAME}
 
